@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>40HC Container Calculator</title>
+</head>
+
+<body>
+
+<h2>Container 40HC Calculator</h2>
+
+<form method="post">
+
+<label>Box Length (mm)</label><br>
+<input type="number" name="length" required><br><br>
+
+<label>Box Width (mm)</label><br>
+<input type="number" name="width" required><br><br>
+
+<label>Box Height (mm)</label><br>
+<input type="number" name="height" required><br><br>
+
+<label>Quantity</label><br>
+<input type="number" name="quantity" required><br><br>
+
+<button type="submit">Calculate</button>
+
+</form>
+
+{% if result %}
+
+<h3>Result</h3>
+
+Boxes per container: {{ result.max_boxes }} <br>
+Containers needed: {{ result.containers }}
+
+{% endif %}
+
+</body>
+</html>
